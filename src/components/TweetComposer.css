@@ -1,0 +1,52 @@
+.composer {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 640px;
+  background: #14141d;
+  border-radius: 20px;
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  z-index: 5;
+}
+
+textarea {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  resize: none;
+  max-height: 160px;
+  outline: none;
+}
+
+.media-icon {
+  color: #ff4fa3;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.media-icon:hover {
+  transform: scale(1.2);
+}
+
+.send-btn {
+  background: #ff4fa3;
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.send-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255,79,163,0.7);
+}

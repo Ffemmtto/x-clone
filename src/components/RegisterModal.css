@@ -1,0 +1,20 @@
+.register {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.register input {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+.register button {
+  background: #ff4fa3;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,75 @@
+.tweet {
+  display: flex;
+  gap: 14px;
+  padding: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.tweet-body {
+  flex: 1;
+}
+
+.tweet-header {
+  display: flex;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.nickname {
+  color: #ff4fa3;
+}
+
+.tweet-text {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+.media-wrapper {
+  margin-top: 8px;
+  border-radius: 16px;
+  overflow: hidden;
+  max-height: 420px;
+}
+
+.media-wrapper img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.media-wrapper video {
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  background: black;
+}
+
+.tweet-actions {
+  display: flex;
+  gap: 18px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.tweet-actions svg {
+  cursor: pointer;
+  transition: transform 0.15s, color 0.15s;
+}
+
+.tweet-actions svg:hover {
+  transform: scale(1.15);
+  color: #ff4fa3;
+}
+
+.like-box {
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
